@@ -10,9 +10,9 @@
 
 
 ## Документация
-- [Игровой процесс](https://github.com/bbl01/Хакатон по ЯМП/docs/GAMEPLAY.md)
-- [Краткое описание проекта](https://github.com/bbl01/Хакатон по ЯМП/docs/PROJECT_OVERVIEW.md)
-- [Презентация проекта](https://github.com/bbl01/Хакатон по ЯМП/docs/хакатон.pptx)
+- [Игровой процесс](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%20%D0%BF%D0%BE%20%D0%AF%D0%9C%D0%9F/docs/GAMEPLAY.md)
+- [Краткое описание проекта](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%20%D0%BF%D0%BE%20%D0%AF%D0%9C%D0%9F/docs/PROJECT_OVERVIEW.md)
+- [Презентация проекта](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%20%D0%BF%D0%BE%20%D0%AF%D0%9C%D0%9F/docs/%D1%85%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD.pptx)
 
 
 ## Возможности прототипа

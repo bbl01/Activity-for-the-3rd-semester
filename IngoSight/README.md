@@ -9,11 +9,11 @@
 
 ## Документация
 
-- [Описание продукта и клиентской проблемы](docs/PROJECT_OVERVIEW.md)
-- [Технический разбор и ограничения реализации](docs/TECHNICAL_REVIEW.md)
-- [Метрики и методика проверки](docs/RESULTS.md)
-- [Бизнес-модель и финансовые гипотезы](docs/BUSINESS_MODEL.md)
-- [Роль в команде](docs/TEAM_ROLES.md)
+- [Описание продукта и клиентской проблемы](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/docs/PROJECT_OVERVIEW.md)
+- [Технический разбор и ограничения реализации](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/docs/TECHNICAL_REVIEW.md)
+- [Метрики и методика проверки](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/docs/RESULTS.md)
+- [Бизнес-модель и финансовые гипотезы](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/docs/BUSINESS_MODEL.md)
+- [Роль в команде](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/docs/TEAM_ROLES.md)
 
 
 ## Демонстрация
