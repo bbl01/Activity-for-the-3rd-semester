@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+build/
+*.exe
+*.o
+*.a
+*.dll
+*.so
+
+# IDE user state
+*.layout
+*.depend
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
