@@ -10,6 +10,6 @@ Hack & Change 2026 - Каскинова [Кумушбаева](https://drive.goo
 
 [IngoSight](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/README.md) - Каскинова [Кумушбаева](https://drive.google.com/file/d/1xG7t_n5ww-MsFV2ek5nbC1oRpms-y1De/view?usp=drive_link) Шарафутдинова
 
-[Акселератор](https://github.com/bbl01/Activity-for-the-3rd-semester/tree/main/CodeRevYou) - Каскинова [Кумушбаева](https://drive.google.com/file/d/1y5qpzXl68oQkpgJXmdDdHjBC0GhCLTWe/view?usp=drive_link) Шарафутдинова
+[Акселератор](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/CodeRevYou%2FREADME.md) - Каскинова [Кумушбаева](https://drive.google.com/file/d/1y5qpzXl68oQkpgJXmdDdHjBC0GhCLTWe/view?usp=drive_link) Шарафутдинова
 
 IDITS - Каскинова Кумушбаева Шарафутдинова
