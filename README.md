@@ -8,8 +8,8 @@
 
 Альфа Будущее — [Каскинова,](https://drive.google.com/file/d/1XmyCPhv8_vkWQkEE1LpHXoQDn4qh-2Pa/view?usp=sharing) [Кумушбаева,](https://drive.google.com/file/d/16_lImPnxjxXTKdFvfd6BvTW781ZHNXL4/view?usp=drive_link) Шарафутдинова;
 
-[IngoSight](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/README.md) — Каскинова, [Кумушбаева,](https://drive.google.com/file/d/1xG7t_n5ww-MsFV2ek5nbC1oRpms-y1De/view?usp=drive_link) Шарафутдинова;
+[IngoSight](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/IngoSight/README.md) — [Каскинова,](https://drive.google.com/file/d/1LDVVXzWaBLB6ytJGGGVwgHSDwSmkyFdV/view?usp=sharing) [Кумушбаева,](https://drive.google.com/file/d/1xG7t_n5ww-MsFV2ek5nbC1oRpms-y1De/view?usp=drive_link) Шарафутдинова;
 
-[Акселератор](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/CodeRevYou%2FREADME.md) — Каскинова, [Кумушбаева,](https://drive.google.com/file/d/1y5qpzXl68oQkpgJXmdDdHjBC0GhCLTWe/view?usp=drive_link) Шарафутдинова;
+[Акселератор](https://github.com/bbl01/Activity-for-the-3rd-semester/blob/main/CodeRevYou%2FREADME.md) — [Каскинова,](https://drive.google.com/file/d/1ChLXcNPVLzAus1qgPaI9TCYQiW3pPGtd/view?usp=sharing) [Кумушбаева,](https://drive.google.com/file/d/1y5qpzXl68oQkpgJXmdDdHjBC0GhCLTWe/view?usp=drive_link) Шарафутдинова;
 
 IDITS — Каскинова, Кумушбаева, Шарафутдинова.
